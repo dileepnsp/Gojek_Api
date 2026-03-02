@@ -38,4 +38,4 @@ s2sphere==0.2.5
 Shapely==1.7.1
 six==1.15.0
 urllib3==1.26.4
-Werkzeug==1.0.1
+Werkzeug==3.1.6
